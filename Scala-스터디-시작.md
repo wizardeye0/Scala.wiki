@@ -4,6 +4,5 @@ PIS(Programmming In Scala) 1장
 
 [trait 확장 적용. 12장 예제 참고]
 
-<img width="631" alt="2017-07-20 1 09 34" src="https://user-images.githubusercontent.com/11926091/28377847-19907b0a-6ce9-11e7-877c-3ae279316034.png">
-
-<img width="251" alt="2017-07-20 1 11 37" src="https://user-images.githubusercontent.com/11926091/28377879-33d4b666-6ce9-11e7-9a24-986744aabd75.png">
+<img width="612" alt="2017-07-20 1 28 07" src="https://user-images.githubusercontent.com/11926091/28378277-a07d0c36-6cea-11e7-839a-878bf4fce1cd.png">
+<img width="254" alt="2017-07-20 1 28 32" src="https://user-images.githubusercontent.com/11926091/28378293-ac0ea924-6cea-11e7-9ca1-9fb2bf19a9df.png">
